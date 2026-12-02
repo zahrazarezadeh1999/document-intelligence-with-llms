@@ -40,8 +40,8 @@ It also explores a hybrid pipeline that combines traditional extraction with vis
 document-intelligence-with-llms/
 │
 ├── README.md
-├── document_intelligence.ipynb
-├── sample_field_report.pdf
+├── notebooks/document_intelligence.ipynb
+├── data/sample_field_report.pdf
 ├── requirements.txt
 └── .gitignore
 ```
